@@ -21,4 +21,4 @@ Practice files:
 
   This line is for feature/test branch.
 
-This workspace is for learning Git conflicts on conflict-b.
+This workspace is for learning common Git operation
