@@ -3,6 +3,7 @@
 This workspace is for learning common Git operations.
 
 You will practice:
+
 - `git status`
 - `git diff`
 - `git add`
@@ -12,5 +13,8 @@ You will practice:
 - `git stash`
 
 Practice files:
+
 - `practice/story.txt`
 - `practice/notes.txt`
+
+  hey u its me
