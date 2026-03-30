@@ -1,0 +1,5 @@
+Line 1: The cat wakes up.
+Line 2: The cat opens a notebook.
+Line 3: The cat finds Git.
+Line 4: The cat closes the notebook.
+Line 5: The cat goes to sleep.

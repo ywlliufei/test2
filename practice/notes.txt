@@ -1,0 +1,4 @@
+Todo:
+- learn status
+- learn diff
+- learn commit
