@@ -20,3 +20,5 @@ Practice files:
   hey u its me
 
   This line is for feature/test branch.
+
+This workspace is for learning common Git operations.
